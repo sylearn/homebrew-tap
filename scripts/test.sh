@@ -8,7 +8,7 @@ version="$(sed -n 's/^  version "\(.*\)"$/\1/p' Casks/aiusage.rb)"
 
 tap="$(brew --repository)/Library/Taps/sylearn/homebrew-tap"
 rm -rf "$tap" && mkdir -p "$(dirname "$tap")" && cp -R . "$tap"
-brew style sylearn/tap
+brew style --cask sylearn/tap/aiusage
 brew install --cask sylearn/tap/aiusage
 app="/Applications/AIUsage.app"
 [[ "$(defaults read "$app/Contents/Info.plist" CFBundleShortVersionString)" == "$version" ]]
