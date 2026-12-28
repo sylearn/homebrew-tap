@@ -1,6 +1,6 @@
 cask "aiusage" do
-  version "0.21.3"
-  sha256 "c3880b81a5c4fcecf1e3b85aadcbd2597c5d53ff4251ed106303dccff3239d3e"
+  version "0.21.4"
+  sha256 "59fa04be0dae99d420c838c93df26b5f9d1be8aca543306a50f72a0a6e815efe"
 
   url "https://github.com/sylearn/AIUsage/releases/download/v#{version}/AIUsage-#{version}-macOS.zip"
   name "AIUsage"
